@@ -12,7 +12,7 @@ One line roasting a smart fridge: it texts that the milk is gone while its owner
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (153 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (152 characters, one line, deterministic).
 
 ---
 
